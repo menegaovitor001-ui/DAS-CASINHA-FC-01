@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080808">
+
+    <title>Meus Dados | DAS CASINHA FC</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/meus-dados.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container navbar">
+
+        <a href="index.html" class="logo">
+            DAS CASINHA FC
+        </a>
+
+        <nav>
+            <a href="index.html">INÍCIO</a>
+            <a href="jogos.html">JOGOS</a>
+            <a href="loja.html">LOJA OFICIAL</a>
+            <a href="beneficios.html">BENEFÍCIOS</a>
+            <a href="minha-conta.html">MINHA CONTA</a>
+        </nav>
+
+    </div>
+</header>
+
+<main class="data-page">
+
+    <!-- CABEÇALHO -->
+
+    <section class="data-banner">
+
+        <span>ÁREA EXCLUSIVA DO MEMBRO</span>
+
+        <h1>MEUS DADOS</h1>
+
+        <p>
+            Consulte suas informações pessoais
+            cadastradas no DAS CASINHA FC.
+        </p>
+
+    </section>
+
+
+    <section class="data-container">
+
+        <div class="data-top">
+
+            <div>
+                <span class="data-subtitle">INFORMAÇÕES DA CONTA</span>
+                <h2>SEUS DADOS PESSOAIS</h2>
+            </div>
+
+            <a href="minha-conta.html" class="back-button">
+                ← VOLTAR
+            </a>
+
+        </div>
+
+
+        <!-- PERFIL -->
+
+        <div class="data-profile">
+
+            <div class="data-avatar">
+                <span id="profile-initials">DC</span>
+            </div>
+
+            <div>
+                <span class="profile-status">SÓCIO-TORCEDOR</span>
+                <h3 id="profile-name">Nome do membro</h3>
+                <p id="profile-email">email@exemplo.com</p>
+            </div>
+
+        </div>
+
+
+        <!-- FORMULÁRIO -->
+
+        <form id="member-data-form">
+
+            <div class="data-section-heading">
+                <h3>INFORMAÇÕES PESSOAIS</h3>
+                <p>Confira os dados do seu cadastro.</p>
+            </div>
+
+
+            <div class="data-form-grid">
+
+                <div class="data-field">
+                    <label for="data-name">NOME COMPLETO</label>
+
+                    <input
+                        type="text"
+                        id="data-name"
+                        name="name"
+                        placeholder="Seu nome completo"
+                        required
+                    >
+                </div>
+
+
+                <div class="data-field">
+                    <label for="data-email">E-MAIL</label>
+
+                    <input
+                        type="email"
+                        id="data-email"
+                        name="email"
+                        placeholder="Seu e-mail"
+                        required
+                    >
+                </div>
+
+
+                <div class="data-field">
+                    <label for="data-phone">TELEFONE</label>
+
+                    <input
+                        type="tel"
+                        id="data-phone"
+                        name="phone"
+                        placeholder="(00) 00000-0000"
+                    >
+                </div>
+
+
+                <div class="data-field">
+                    <label for="data-plan">PLANO DE MEMBRO</label>
+
+                    <input
+                        type="text"
+                        id="data-plan"
+                        name="plan"
+                        placeholder="Plano escolhido"
+                        readonly
+                    >
+                </div>
+
+            </div>
+
+
+            <div class="data-section-heading account-info-heading">
+                <h3>INFORMAÇÕES DA ASSOCIAÇÃO</h3>
+                <p>Dados relacionados à sua participação no clube.</p>
+            </div>
+
+
+            <div class="data-form-grid">
+
+                <div class="data-field">
+                    <label for="data-number">NÚMERO DE MEMBRO</label>
+
+                    <input
+                        type="text"
+                        id="data-number"
+                        value="Aguardando cadastro"
+                        readonly
+                    >
+                </div>
+
+
+                <div class="data-field">
+                    <label for="data-status">SITUAÇÃO</label>
+
+                    <input
+                        type="text"
+                        id="data-status"
+                        value="Cadastro demonstrativo"
+                        readonly
+                    >
+                </div>
+
+
+                <div class="data-field">
+                    <label for="data-created">DATA DE CADASTRO</label>
+
+                    <input
+                        type="text"
+                        id="data-created"
+                        value="Não disponível"
+                        readonly
+                    >
+                </div>
+
+
+                <div class="data-field">
+                    <label for="data-payment">MENSALIDADE</label>
+
+                    <input
+                        type="text"
+                        id="data-payment"
+                        value="Não ativada"
+                        readonly
+                    >
+                </div>
+
+            </div>
+
+
+            <div class="data-message" id="data-message"></div>
+
+
+            <div class="data-actions">
+
+                <button type="submit" class="save-data-button">
+                    SALVAR ALTERAÇÕES
+                </button>
+
+                <a href="minha-conta.html" class="cancel-data-button">
+                    CANCELAR
+                </a>
+
+            </div>
+
+        </form>
+
+
+        <div class="data-security">
+            <span>🔒</span>
+
+            <div>
+                <h3>SEUS DADOS SÃO IMPORTANTES</h3>
+
+                <p>
+                    Suas informações devem ser utilizadas somente
+                    para a administração do programa de sócio-torcedor.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="footer">
+
+    <p>
+        © <span id="data-year"></span>
+        DAS CASINHA FC. TODOS OS DIREITOS RESERVADOS.
+    </p>
+
+</footer>
+
+<script src="js/meus-dados.js"></script>
+
+</body>
+</html>

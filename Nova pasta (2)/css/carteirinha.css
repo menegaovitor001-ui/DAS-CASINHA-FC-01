@@ -1,0 +1,421 @@
+
+/* =====================================
+   DAS CASINHA FC | CARTEIRINHA DIGITAL
+===================================== */
+
+.digital-card-page {
+    min-height: 80vh;
+    padding-bottom: 70px;
+    background: #0b0b0b;
+    color: #fff;
+}
+
+.digital-card-banner {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(135deg, #1b1b1b, #080808);
+    border-bottom: 1px solid #292929;
+}
+
+.digital-card-banner span,
+.digital-card-heading span {
+    color: #999;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.digital-card-banner h1 {
+    font-size: clamp(32px, 6vw, 55px);
+    font-weight: 900;
+    margin: 15px 0;
+}
+
+.digital-card-banner p {
+    color: #999;
+    line-height: 1.6;
+}
+
+.digital-card-container {
+    width: min(850px, 92%);
+    margin: 45px auto;
+}
+
+.digital-card-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.digital-card-heading h2 {
+    font-size: 25px;
+    margin-top: 8px;
+}
+
+.card-back,
+.card-data-button {
+    padding: 12px 18px;
+    border: 1px solid #555;
+    color: #fff;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.card-back:hover,
+.card-data-button:hover {
+    background: #fff;
+    color: #080808;
+}
+
+
+/* CARTEIRINHA */
+
+.member-card {
+    width: 100%;
+    max-width: 680px;
+    min-height: 385px;
+    margin: 0 auto;
+    padding: 30px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background:
+        radial-gradient(circle at 90% 10%, #353535 0%, transparent 35%),
+        linear-gradient(135deg, #222 0%, #080808 75%);
+    border: 1px solid #666;
+    border-radius: 17px;
+    box-shadow: 0 20px 55px rgba(0,0,0,.5);
+    isolation: isolate;
+}
+
+.member-card::before {
+    content: "";
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 50%;
+    right: -100px;
+    bottom: -150px;
+    z-index: -1;
+}
+
+.member-card::after {
+    content: "";
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    border: 1px solid rgba(255,255,255,.06);
+    border-radius: 50%;
+    right: -65px;
+    bottom: -115px;
+    z-index: -1;
+}
+
+.card-background-text {
+    position: absolute;
+    right: -15px;
+    bottom: 65px;
+    font-size: 60px;
+    font-weight: 900;
+    color: rgba(255,255,255,.035);
+    transform: rotate(-90deg);
+    transform-origin: right center;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.card-club {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.card-crest {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.card-club strong {
+    display: block;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+.card-club span {
+    display: block;
+    color: #aaa;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+.card-type {
+    padding: 8px 12px;
+    border: 1px solid #777;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    font-weight: 800;
+}
+
+.card-main {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin: 25px 0;
+}
+
+.card-member-photo {
+    width: 105px;
+    height: 120px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(145deg, #333, #111);
+    border: 1px solid #666;
+    border-radius: 5px;
+}
+
+.card-member-photo span {
+    font-size: 30px;
+    font-weight: 900;
+    color: #bbb;
+}
+
+.card-member-info {
+    min-width: 0;
+    flex: 1;
+}
+
+.card-label {
+    display: block;
+    color: #999;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.card-member-info h2 {
+    font-size: clamp(17px, 3vw, 25px);
+    font-weight: 900;
+    overflow-wrap: anywhere;
+    margin-bottom: 25px;
+}
+
+.card-data-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+.card-data-row strong {
+    display: block;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.card-bottom {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 15px;
+    border-top: 1px solid #444;
+    padding-top: 17px;
+}
+
+.card-bottom span {
+    display: block;
+    color: #999;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+    margin-bottom: 6px;
+}
+
+.card-bottom strong {
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.card-year {
+    font-size: 21px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+
+/* INFORMAÇÕES */
+
+.card-information {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 30px 0;
+}
+
+.information-item {
+    padding: 18px;
+    background: #171717;
+    border: 1px solid #292929;
+}
+
+.information-item span {
+    display: block;
+    color: #999;
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.information-item strong {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+
+/* AÇÕES */
+
+.card-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.card-print-button {
+    padding: 15px 23px;
+    background: #fff;
+    border: 1px solid #fff;
+    color: #080808;
+    font-size: 11px;
+    font-weight: 900;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.card-print-button:hover {
+    background: #bbb;
+}
+
+.card-notice {
+    margin-top: 30px;
+    padding: 20px;
+    background: #171717;
+    border-left: 3px solid #888;
+}
+
+.card-notice strong {
+    font-size: 12px;
+}
+
+.card-notice p {
+    color: #999;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-top: 8px;
+}
+
+
+/* IMPRESSÃO / PDF */
+
+@media print {
+
+    @page {
+        size: landscape;
+        margin: 10mm;
+    }
+
+    body {
+        background: #fff !important;
+        color: #000 !important;
+    }
+
+    .header,
+    .digital-card-banner,
+    .digital-card-heading,
+    .card-information,
+    .card-actions,
+    .card-notice,
+    .footer {
+        display: none !important;
+    }
+
+    .digital-card-page {
+        background: #fff !important;
+        padding: 0 !important;
+    }
+
+    .digital-card-container {
+        width: 100%;
+        margin: 0;
+    }
+
+    .member-card {
+        width: 100%;
+        max-width: 680px;
+        margin: 20px auto;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        box-shadow: none;
+    }
+
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .member-card {
+        min-height: 350px;
+        padding: 20px;
+        border-radius: 12px;
+    }
+
+    .card-crest {
+        width: 43px;
+        height: 43px;
+    }
+
+    .card-club strong {
+        font-size: 12px;
+    }
+
+    .card-type {
+        font-size: 7px;
+        padding: 7px;
+    }
+
+    .card-member-photo {
+        width: 75px;
+        height: 95px;
+    }
+
+    .card-main {
+        gap: 13px;
+    }
+
+    .card-data-row {
+        gap: 18px;
+    }
+
+    .card-information {
+        grid-template-columns: 1fr;
+    }
+
+}

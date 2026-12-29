@@ -1,0 +1,458 @@
+
+/* =========================================
+   DAS CASINHA FC | ÁREA DO SÓCIO
+========================================= */
+
+.member-dashboard {
+    background: #080808;
+    color: #fff;
+}
+
+.dashboard-logout {
+    padding: 11px 20px;
+    border: 1px solid #555;
+    border-radius: 4px;
+    background: transparent;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.dashboard-logout:hover {
+    background: #fff;
+    color: #080808;
+}
+
+.dashboard-welcome {
+    position: relative;
+    overflow: hidden;
+    padding: 75px 0;
+    background:
+        linear-gradient(90deg, #080808, rgba(8,8,8,.75)),
+        #181818;
+    border-bottom: 1px solid #292929;
+}
+
+.dashboard-welcome-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.dashboard-tag {
+    color: #999;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.dashboard-welcome h1 {
+    margin: 15px 0;
+    font-size: clamp(35px, 6vw, 65px);
+    font-weight: 900;
+}
+
+.dashboard-welcome h1 span {
+    color: #888;
+}
+
+.dashboard-welcome p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.dashboard-welcome-badge img {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+}
+
+.dashboard-main {
+    padding: 65px 0;
+}
+
+/* CARTEIRINHA */
+
+.dashboard-card {
+    max-width: 650px;
+    margin: 0 auto 70px;
+    padding: 27px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #202020, #090909);
+    border: 1px solid #555;
+    border-radius: 12px;
+    box-shadow: 0 15px 45px rgba(0,0,0,.35);
+}
+
+.membership-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #444;
+}
+
+.membership-card-header span {
+    color: #aaa;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.membership-card-header h2 {
+    margin-top: 7px;
+    font-size: 18px;
+}
+
+.membership-card-header img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.membership-card-body {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 28px 0;
+}
+
+.membership-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 75px;
+    height: 75px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 50%;
+    background: #fff;
+    color: #080808;
+    font-size: 23px;
+    font-weight: 900;
+}
+
+.membership-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.membership-details {
+    display: grid;
+    gap: 7px;
+}
+
+.membership-details small,
+.membership-card-footer small {
+    color: #999;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.membership-details h3 {
+    margin-bottom: 7px;
+    font-size: 16px;
+}
+
+.membership-details strong {
+    font-size: 13px;
+}
+
+.membership-card-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding-top: 20px;
+    border-top: 1px solid #444;
+}
+
+.membership-card-footer div {
+    display: grid;
+    gap: 7px;
+}
+
+.membership-card-footer strong {
+    font-size: 11px;
+}
+
+/* TÍTULOS */
+
+.dashboard-section-heading {
+    margin: 55px 0 25px;
+}
+
+.dashboard-section-heading > span {
+    color: #888;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.dashboard-section-heading h2 {
+    margin: 10px 0;
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.dashboard-section-heading p {
+    color: #999;
+    font-size: 13px;
+}
+
+/* RESUMO */
+
+.dashboard-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.dashboard-info-card {
+    display: grid;
+    gap: 12px;
+    padding: 25px;
+    background: #151515;
+    border: 1px solid #303030;
+    border-radius: 7px;
+}
+
+.dashboard-info-card span {
+    color: #999;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.dashboard-info-card strong {
+    font-size: 23px;
+}
+
+.dashboard-info-card small {
+    color: #777;
+    font-size: 11px;
+}
+
+/* PAGAMENTO */
+
+.dashboard-payment-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    margin-top: 30px;
+    padding: 30px;
+    background: #171717;
+    border: 1px solid #333;
+    border-radius: 7px;
+}
+
+.dashboard-payment-card h2 {
+    margin: 12px 0;
+    font-size: 23px;
+}
+
+.dashboard-payment-card p {
+    color: #999;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.dashboard-action-button,
+.product-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 43px;
+    padding: 0 20px;
+    background: #fff;
+    color: #080808;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.dashboard-action-button:hover,
+.product-button:hover {
+    background: #bbb;
+}
+
+/* PRODUTOS */
+
+.dashboard-products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.dashboard-product {
+    overflow: hidden;
+    background: #151515;
+    border: 1px solid #303030;
+    border-radius: 7px;
+    transition: .3s;
+}
+
+.dashboard-product:hover {
+    transform: translateY(-5px);
+    border-color: #777;
+}
+
+.dashboard-product-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 240px;
+    padding: 20px;
+    background: #202020;
+}
+
+.dashboard-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.dashboard-product-info {
+    padding: 22px;
+}
+
+.dashboard-product-info > span {
+    color: #888;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.dashboard-product-info h3 {
+    margin: 10px 0 18px;
+    font-size: 17px;
+}
+
+.product-prices {
+    display: grid;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.product-prices strong {
+    font-size: 20px;
+}
+
+.product-prices small {
+    color: #999;
+    font-size: 10px;
+}
+
+.product-button {
+    width: 100%;
+}
+
+/* BENEFÍCIOS */
+
+.dashboard-benefits {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 70px;
+    padding: 45px;
+    background: linear-gradient(120deg, #1d1d1d, #101010);
+    border: 1px solid #333;
+    border-radius: 8px;
+}
+
+.dashboard-benefits h2 {
+    margin: 15px 0;
+    font-size: 35px;
+    line-height: 1.1;
+}
+
+.dashboard-benefits p {
+    max-width: 400px;
+    color: #999;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.dashboard-benefit-highlight {
+    display: grid;
+    gap: 12px;
+    text-align: right;
+}
+
+.dashboard-benefit-highlight span {
+    color: #888;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.dashboard-benefit-highlight strong {
+    font-size: 23px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 850px) {
+    .dashboard-products-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-benefits {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .dashboard-benefit-highlight {
+        text-align: left;
+    }
+}
+
+@media (max-width: 600px) {
+    .dashboard-welcome {
+        padding: 55px 0;
+    }
+
+    .dashboard-welcome-badge img {
+        width: 75px;
+        height: 75px;
+    }
+
+    .dashboard-summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-products-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-payment-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .dashboard-card {
+        padding: 20px;
+    }
+
+    .membership-card-body {
+        gap: 13px;
+    }
+
+    .membership-avatar {
+        width: 60px;
+        height: 60px;
+    }
+
+    .dashboard-benefits {
+        padding: 25px;
+    }
+
+    .dashboard-benefits h2 {
+        font-size: 29px;
+    }
+}

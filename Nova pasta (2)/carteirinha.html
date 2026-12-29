@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080808">
+
+    <title>Carteirinha Digital | DAS CASINHA FC</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/carteirinha.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container navbar">
+
+        <a href="index.html" class="logo">
+            DAS CASINHA FC
+        </a>
+
+        <nav>
+            <a href="index.html">INÍCIO</a>
+            <a href="loja.html">LOJA OFICIAL</a>
+            <a href="beneficios.html">BENEFÍCIOS</a>
+            <a href="minha-conta.html">MINHA CONTA</a>
+        </nav>
+
+    </div>
+</header>
+
+
+<main class="digital-card-page">
+
+    <section class="digital-card-banner">
+
+        <span>IDENTIFICAÇÃO OFICIAL</span>
+
+        <h1>CARTEIRINHA DIGITAL</h1>
+
+        <p>
+            Sua identidade como parte da família DAS CASINHA FC.
+        </p>
+
+    </section>
+
+
+    <section class="digital-card-container">
+
+        <div class="digital-card-heading">
+
+            <div>
+                <span>ÁREA DO SÓCIO-TORCEDOR</span>
+                <h2>SUA CARTEIRINHA</h2>
+            </div>
+
+            <a href="minha-conta.html" class="card-back">
+                ← VOLTAR
+            </a>
+
+        </div>
+
+
+        <!-- CARTEIRINHA -->
+
+        <div class="member-card" id="member-card">
+
+            <div class="card-background-text">
+                DAS CASINHA
+            </div>
+
+            <div class="card-top">
+
+                <div class="card-club">
+
+                    <img
+                        src="img/escudos/escudodascasinha.png"
+                        alt="Escudo DAS CASINHA FC"
+                        class="card-crest"
+                    >
+
+                    <div>
+                        <strong>DAS CASINHA FC</strong>
+                        <span>CLUBE OFICIAL</span>
+                    </div>
+
+                </div>
+
+                <div class="card-type">
+                    SÓCIO-TORCEDOR
+                </div>
+
+            </div>
+
+
+            <div class="card-main">
+
+                <div class="card-member-photo">
+                    <span id="card-initials">DC</span>
+                </div>
+
+                <div class="card-member-info">
+
+                    <span class="card-label">NOME DO MEMBRO</span>
+
+                    <h2 id="card-name">
+                        NOME DO MEMBRO
+                    </h2>
+
+                    <div class="card-data-row">
+
+                        <div>
+                            <span class="card-label">NÚMERO</span>
+                            <strong id="card-number">DC-0001</strong>
+                        </div>
+
+                        <div>
+                            <span class="card-label">PLANO</span>
+                            <strong id="card-plan">MEMBRO</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="card-bottom">
+
+                <div>
+                    <span>IDENTIDADE OFICIAL DO TORCEDOR</span>
+                    <strong id="card-status">CARTEIRINHA DEMONSTRATIVA</strong>
+                </div>
+
+                <div class="card-year">
+                    DCFC
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- INFORMAÇÕES -->
+
+        <div class="card-information">
+
+            <div class="information-item">
+                <span>MEMBRO</span>
+                <strong id="information-name">Não identificado</strong>
+            </div>
+
+            <div class="information-item">
+                <span>PLANO</span>
+                <strong id="information-plan">Não informado</strong>
+            </div>
+
+            <div class="information-item">
+                <span>IDENTIFICAÇÃO</span>
+                <strong id="information-number">DC-0001</strong>
+            </div>
+
+        </div>
+
+
+        <!-- BOTÕES -->
+
+        <div class="card-actions">
+
+            <button id="print-card" class="card-print-button">
+                IMPRIMIR / SALVAR PDF
+            </button>
+
+            <a href="meus-dados.html" class="card-data-button">
+                MEUS DADOS
+            </a>
+
+        </div>
+
+
+        <div class="card-notice">
+
+            <strong>ATENÇÃO</strong>
+
+            <p>
+                Esta é uma versão demonstrativa da carteirinha digital.
+                A validação oficial do número de membro e da situação
+                cadastral será implementada com a integração ao Supabase.
+            </p>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="footer">
+
+    <p>
+        © <span id="card-year"></span>
+        DAS CASINHA FC. TODOS OS DIREITOS RESERVADOS.
+    </p>
+
+</footer>
+
+
+<script src="js/carteirinha.js"></script>
+
+</body>
+</html>

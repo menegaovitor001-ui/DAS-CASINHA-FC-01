@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080808">
+
+    <title>Área do Sócio | DAS CASINHA FC</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/area-socio.css">
+
+    <script src="js/area-socio.js" defer></script>
+</head>
+
+<body class="member-dashboard">
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                <img src="img/escudos/escudodascasinha.png"
+                     alt="Escudo Das Casinha FC">
+                <span>DAS CASINHA <strong>FC</strong></span>
+            </a>
+
+            <nav class="nav-menu">
+                <a href="index.html">INÍCIO</a>
+                <a href="jogos.html">JOGOS</a>
+                <a href="elenco.html">ELENCO</a>
+                <a href="loja.html">LOJA OFICIAL</a>
+            </nav>
+
+            <button type="button" id="member-logout"
+                    class="dashboard-logout">
+                SAIR
+            </button>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- BOAS-VINDAS -->
+        <section class="dashboard-welcome">
+
+            <div class="container dashboard-welcome-content">
+
+                <div>
+                    <span class="dashboard-tag">ÁREA EXCLUSIVA</span>
+
+                    <h1>
+                        OLÁ, <span id="dashboard-name">SÓCIO</span>!
+                    </h1>
+
+                    <p>
+                        Seja bem-vindo à sua área exclusiva do
+                        DAS CASINHA FC.
+                    </p>
+                </div>
+
+                <div class="dashboard-welcome-badge">
+                    <img src="img/escudos/escudodascasinha.png"
+                         alt="Escudo do clube">
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CONTEÚDO -->
+        <section class="dashboard-main section">
+
+            <div class="container">
+
+                <!-- CARTEIRINHA -->
+                <div class="dashboard-card membership-card">
+
+                    <div class="membership-card-header">
+                        <div>
+                            <span>MEMBRO OFICIAL</span>
+                            <h2>DAS CASINHA FC</h2>
+                        </div>
+
+                        <img src="img/escudos/escudodascasinha.png"
+                             alt="Escudo">
+                    </div>
+
+                    <div class="membership-card-body">
+
+                        <div class="membership-avatar"
+                             id="member-avatar">
+                            DC
+                        </div>
+
+                        <div class="membership-details">
+                            <small>NOME DO MEMBRO</small>
+                            <h3 id="card-member-name">SÓCIO TORCEDOR</h3>
+
+                            <small>PLANO CONTRATADO</small>
+                            <strong id="card-member-plan">PENDENTE</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="membership-card-footer">
+                        <div>
+                            <small>MATRÍCULA</small>
+                            <strong id="card-member-id">PENDENTE</strong>
+                        </div>
+
+                        <div>
+                            <small>STATUS</small>
+                            <strong id="card-member-status">
+                                AGUARDANDO
+                            </strong>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- RESUMO -->
+                <div class="dashboard-section-heading">
+                    <span>VISÃO GERAL</span>
+                    <h2>MINHA CONTA</h2>
+                </div>
+
+                <div class="dashboard-summary-grid">
+
+                    <div class="dashboard-info-card">
+                        <span>MEU PLANO</span>
+                        <strong id="dashboard-plan">---</strong>
+                        <small>Categoria de associado</small>
+                    </div>
+
+                    <div class="dashboard-info-card">
+                        <span>MENSALIDADE</span>
+                        <strong id="dashboard-price">R$ 0,00</strong>
+                        <small>Valor mensal</small>
+                    </div>
+
+                    <div class="dashboard-info-card">
+                        <span>STATUS</span>
+                        <strong id="dashboard-status">PENDENTE</strong>
+                        <small>Situação da associação</small>
+                    </div>
+
+                </div>
+
+                <!-- MENSALIDADE -->
+                <div class="dashboard-payment-card">
+
+                    <div>
+                        <span class="dashboard-tag">FINANCEIRO</span>
+                        <h2>MINHA MENSALIDADE</h2>
+
+                        <p id="payment-description">
+                            Sua adesão está aguardando confirmação.
+                        </p>
+                    </div>
+
+                    <a href="pagamento-socio.html"
+                       class="dashboard-action-button">
+                        VER PAGAMENTO
+                    </a>
+
+                </div>
+
+                <!-- LOJA -->
+                <div class="dashboard-section-heading">
+                    <span>VISTA NOSSA CAMISA</span>
+                    <h2>LOJA OFICIAL</h2>
+                    <p>Produtos oficiais do DAS CASINHA FC.</p>
+                </div>
+
+                <div class="dashboard-products-grid">
+
+                    <article class="dashboard-product">
+
+                        <div class="dashboard-product-image">
+                            <img src="img/produtos/camisa-oficial.png"
+                                 alt="Camisa oficial do clube">
+                        </div>
+
+                        <div class="dashboard-product-info">
+                            <span>PRODUTO OFICIAL</span>
+                            <h3>CAMISA OFICIAL</h3>
+
+                            <div class="product-prices">
+                                <strong>R$ 70,00</strong>
+                                <small>
+                                    Sócio: consulte seu desconto
+                                </small>
+                            </div>
+
+                            <a href="loja.html"
+                               class="product-button">
+                                VER PRODUTO
+                            </a>
+                        </div>
+
+                    </article>
+
+                    <article class="dashboard-product">
+
+                        <div class="dashboard-product-image">
+                            <img src="img/produtos/agasalho.png"
+                                 alt="Agasalho do clube">
+                        </div>
+
+                        <div class="dashboard-product-info">
+                            <span>PRODUTO OFICIAL</span>
+                            <h3>AGASALHO OFICIAL</h3>
+
+                            <div class="product-prices">
+                                <strong>R$ 220,00</strong>
+                                <small>
+                                    Sócio: consulte seu desconto
+                                </small>
+                            </div>
+
+                            <a href="loja.html"
+                               class="product-button">
+                                VER PRODUTO
+                            </a>
+                        </div>
+
+                    </article>
+
+                    <article class="dashboard-product">
+
+                        <div class="dashboard-product-image">
+                            <img src="img/produtos/mochila.png"
+                                 alt="Mochila do clube">
+                        </div>
+
+                        <div class="dashboard-product-info">
+                            <span>PRODUTO OFICIAL</span>
+                            <h3>MOCHILA OFICIAL</h3>
+
+                            <div class="product-prices">
+                                <strong>R$ 50,00</strong>
+                                <small>
+                                    Sócio: consulte seu desconto
+                                </small>
+                            </div>
+
+                            <a href="loja.html"
+                               class="product-button">
+                                VER PRODUTO
+                            </a>
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <!-- BENEFÍCIOS -->
+                <div class="dashboard-benefits">
+
+                    <div>
+                        <span class="dashboard-tag">
+                            VANTAGENS EXCLUSIVAS
+                        </span>
+
+                        <h2>
+                            SER SÓCIO É<br>
+                            FAZER PARTE.
+                        </h2>
+
+                        <p>
+                            Aproveite condições especiais na compra
+                            dos produtos oficiais do nosso clube.
+                        </p>
+                    </div>
+
+                    <div class="dashboard-benefit-highlight">
+                        <span>SEU CLUBE</span>
+                        <strong>SUAS VANTAGENS.</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="container">
+            <p>
+                © <span id="year"></span> DAS CASINHA FC.
+                TODOS OS DIREITOS RESERVADOS.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>

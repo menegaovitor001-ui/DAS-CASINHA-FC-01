@@ -1,0 +1,556 @@
+
+/* =========================================
+   DAS CASINHA FC | SÓCIO-TORCEDOR
+========================================= */
+
+.members-page {
+    background: #080808;
+    color: #fff;
+}
+
+.members-page .header {
+    position: relative;
+    z-index: 10;
+}
+
+.members-page .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.members-page .logo img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.members-page .logo span {
+    color: #fff;
+    font-weight: 800;
+}
+
+.members-page .logo strong {
+    color: #999;
+}
+
+.members-page .nav-menu a.active {
+    color: #fff;
+    border-bottom: 2px solid #fff;
+}
+
+.members-account {
+    padding: 12px 17px;
+    border: 1px solid #555;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.members-account:hover {
+    background: #fff;
+    color: #080808;
+}
+
+/* HERO */
+
+.members-hero {
+    position: relative;
+    min-height: 540px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background:
+        linear-gradient(90deg, rgba(0,0,0,.96), rgba(0,0,0,.55)),
+        url("../img/escudos/escudodascasinha.png") center 35% / contain no-repeat,
+        #111;
+}
+
+.members-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, #080808 0%, transparent 45%);
+    pointer-events: none;
+}
+
+.members-hero-content {
+    position: relative;
+    z-index: 1;
+    padding-top: 70px;
+    padding-bottom: 90px;
+}
+
+.members-eyebrow,
+.members-section-tag {
+    display: inline-block;
+    color: #aaa;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.members-hero h1 {
+    margin: 20px 0;
+    font-size: clamp(55px, 9vw, 105px);
+    line-height: .95;
+    font-weight: 900;
+    letter-spacing: -4px;
+}
+
+.members-hero h1 span,
+.members-intro h2 span,
+.members-heading h2 span,
+.members-register-info h2 span {
+    color: #888;
+}
+
+.members-hero p {
+    max-width: 480px;
+    margin-bottom: 30px;
+    color: #c2c2c2;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.members-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0 26px;
+    background: #fff;
+    color: #080808;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.members-button:hover {
+    background: #bdbdbd;
+    transform: translateY(-3px);
+}
+
+/* INTRODUÇÃO */
+
+.members-intro {
+    padding-top: 85px;
+    padding-bottom: 75px;
+    text-align: center;
+}
+
+.members-intro h2,
+.members-heading h2,
+.members-register-info h2 {
+    margin: 18px 0;
+    font-size: clamp(34px, 5vw, 55px);
+    line-height: 1.08;
+    font-weight: 900;
+}
+
+.members-intro p {
+    max-width: 750px;
+    margin: 0 auto;
+    color: #aaa;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* PLANOS */
+
+.members-plans {
+    padding: 80px 0;
+    background: #101010;
+}
+
+.members-heading {
+    margin-bottom: 45px;
+    text-align: center;
+}
+
+.members-heading p {
+    color: #999;
+    font-size: 14px;
+}
+
+.members-plans-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.member-plan {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 390px;
+    padding: 27px 22px;
+    background: #181818;
+    border: 1px solid #303030;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.member-plan:hover {
+    transform: translateY(-7px);
+    border-color: #888;
+    box-shadow: 0 15px 35px rgba(0,0,0,.3);
+}
+
+.member-plan-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.member-plan-symbol {
+    color: #777;
+    font-size: 12px;
+    font-weight: 900;
+}
+
+.member-plan-label {
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.member-plan h3 {
+    margin-top: 28px;
+    font-size: 26px;
+    font-weight: 900;
+}
+
+.member-price {
+    margin: 15px 0 22px;
+    font-size: 38px;
+    font-weight: 900;
+    white-space: nowrap;
+}
+
+.member-price small {
+    font-size: 17px;
+}
+
+.member-price span {
+    color: #999;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.member-plan-line {
+    height: 1px;
+    background: #383838;
+    margin-bottom: 20px;
+}
+
+.member-plan ul {
+    display: grid;
+    gap: 14px;
+    margin: 0 0 28px;
+    padding: 0;
+    list-style: none;
+}
+
+.member-plan li {
+    color: #c0c0c0;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.member-plan li::before {
+    content: "✓";
+    margin-right: 9px;
+    color: #fff;
+    font-weight: 900;
+}
+
+.member-select {
+    width: 100%;
+    min-height: 45px;
+    margin-top: auto;
+    border: 1px solid #666;
+    border-radius: 4px;
+    background: transparent;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.member-select:hover {
+    background: #fff;
+    color: #080808;
+}
+
+.bronze .member-plan-label {
+    color: #cd9567;
+}
+
+.silver .member-plan-label {
+    color: #c1c9d0;
+}
+
+.gold .member-plan-label {
+    color: #e2b84c;
+}
+
+.diamond .member-plan-label {
+    color: #80cafa;
+}
+
+.members-note {
+    margin-top: 25px;
+    color: #777;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* CADASTRO */
+
+.members-register {
+    padding: 90px 0;
+}
+
+.members-register-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.members-register-info > p {
+    max-width: 450px;
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.members-payment-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 35px;
+    padding: 18px;
+    max-width: 380px;
+    background: #151515;
+    border: 1px solid #303030;
+    border-radius: 6px;
+}
+
+.pix-symbol {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background: #fff;
+    color: #080808;
+    font-size: 13px;
+    font-weight: 900;
+    border-radius: 5px;
+}
+
+.members-payment-info div {
+    display: grid;
+    gap: 6px;
+}
+
+.members-payment-info strong {
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.members-payment-info small {
+    color: #999;
+    font-size: 11px;
+}
+
+.members-form-card {
+    padding: 35px;
+    background: #141414;
+    border: 1px solid #303030;
+    border-radius: 8px;
+}
+
+.members-form-card h3 {
+    font-size: 22px;
+    font-weight: 900;
+}
+
+.members-form-card > p {
+    margin: 8px 0 28px;
+    color: #999;
+    font-size: 12px;
+}
+
+.member-form-field {
+    display: grid;
+    gap: 9px;
+    margin-bottom: 19px;
+}
+
+.member-form-field label {
+    color: #ddd;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.member-form-field input,
+.member-form-field select {
+    width: 100%;
+    min-height: 47px;
+    padding: 0 14px;
+    outline: none;
+    border: 1px solid #383838;
+    border-radius: 4px;
+    background: #0b0b0b;
+    color: #fff;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.member-form-field input:focus,
+.member-form-field select:focus {
+    border-color: #aaa;
+}
+
+.member-form-field input::placeholder {
+    color: #666;
+}
+
+.member-terms {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 20px 0;
+    color: #999;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.member-terms input {
+    margin-top: 3px;
+    accent-color: #fff;
+}
+
+.members-submit {
+    width: 100%;
+    min-height: 49px;
+    border: none;
+    border-radius: 4px;
+    background: #fff;
+    color: #080808;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.members-submit:hover {
+    background: #bbb;
+}
+
+.member-message {
+    margin-top: 15px;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.member-message.success {
+    color: #8fd49c;
+}
+
+.member-message.error {
+    color: #ff8585;
+}
+
+/* CHAMADA FINAL */
+
+.members-final {
+    padding: 75px 20px;
+    background: #151515;
+    text-align: center;
+}
+
+.members-final h2 {
+    font-size: clamp(28px, 5vw, 45px);
+    font-weight: 900;
+}
+
+.members-final p {
+    margin: 15px 0 25px;
+    color: #aaa;
+    font-size: 14px;
+}
+
+/* RODAPÉ */
+
+.members-page .footer {
+    padding: 25px 15px;
+    background: #050505;
+    text-align: center;
+}
+
+.members-page .footer p {
+    color: #777;
+    font-size: 10px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 1000px) {
+    .members-plans-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .members-register-grid {
+        gap: 35px;
+    }
+}
+
+@media (max-width: 750px) {
+    .members-register-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .members-hero {
+        min-height: 480px;
+    }
+
+    .members-hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .members-form-card {
+        padding: 25px 20px;
+    }
+
+    .members-account {
+        padding: 9px 11px;
+        font-size: 9px;
+    }
+}
+
+@media (max-width: 480px) {
+    .members-plans-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .member-plan {
+        min-height: 350px;
+    }
+
+    .members-intro,
+    .members-plans,
+    .members-register {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+}

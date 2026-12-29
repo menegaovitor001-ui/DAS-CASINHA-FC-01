@@ -1,0 +1,254 @@
+
+/* =====================================
+   DAS CASINHA FC | BENEFÍCIOS
+===================================== */
+
+.benefits-banner {
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background:
+        linear-gradient(90deg, #080808 15%, rgba(8,8,8,.78) 65%, rgba(8,8,8,.35)),
+        url("../img/produtos/banner-beneficios.jpg") center/cover no-repeat,
+        #151515;
+    border-bottom: 1px solid #292929;
+}
+
+.benefits-banner-content {
+    max-width: 650px;
+}
+
+.benefits-banner-content > span,
+.benefits-intro > span,
+.plans-heading > span,
+.benefits-cta > span {
+    color: #aaa;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.benefits-banner h1 {
+    font-size: clamp(45px, 8vw, 82px);
+    line-height: .98;
+    font-weight: 900;
+    margin: 20px 0;
+}
+
+.benefits-banner p {
+    color: #bbb;
+    line-height: 1.7;
+    max-width: 450px;
+    margin-bottom: 25px;
+}
+
+.benefits-button {
+    display: inline-block;
+    padding: 15px 25px;
+    background: #fff;
+    color: #080808;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.benefits-button:hover {
+    background: #bbb;
+    transform: translateY(-3px);
+}
+
+/* INTRODUÇÃO */
+
+.benefits-intro {
+    padding-top: 75px;
+    padding-bottom: 45px;
+    text-align: center;
+}
+
+.benefits-intro h2 {
+    font-size: clamp(28px, 5vw, 42px);
+    margin: 15px 0;
+}
+
+.benefits-intro p {
+    max-width: 680px;
+    margin: auto;
+    color: #999;
+    line-height: 1.8;
+}
+
+/* CARDS */
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding-bottom: 85px;
+}
+
+.benefit-card {
+    background: #171717;
+    border: 1px solid #292929;
+    padding: 30px;
+    transition: .3s;
+}
+
+.benefit-card:hover {
+    transform: translateY(-5px);
+    border-color: #777;
+    background: #202020;
+}
+
+.benefit-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #666;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 900;
+}
+
+.benefit-card h3 {
+    font-size: 16px;
+    margin: 22px 0 12px;
+}
+
+.benefit-card p {
+    color: #999;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* PLANOS */
+
+.benefits-plans {
+    padding: 75px 0;
+    background: #141414;
+    border-top: 1px solid #292929;
+    border-bottom: 1px solid #292929;
+}
+
+.plans-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.plans-heading h2 {
+    font-size: clamp(30px, 5vw, 45px);
+    margin: 15px 0;
+}
+
+.plans-heading p {
+    color: #999;
+}
+
+.plans-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+}
+
+.benefit-plan {
+    padding: 28px 20px;
+    background: #1c1c1c;
+    border: 1px solid #333;
+    text-align: center;
+    transition: .3s;
+}
+
+.benefit-plan:hover {
+    border-color: #888;
+    transform: translateY(-5px);
+}
+
+.benefit-plan > span {
+    color: #888;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.benefit-plan h3 {
+    font-size: 25px;
+    margin: 18px 0;
+}
+
+.benefit-plan p {
+    min-height: 55px;
+    color: #999;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.benefit-plan a {
+    display: block;
+    margin-top: 20px;
+    padding: 13px 8px;
+    border: 1px solid #777;
+    color: #fff;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 900;
+    transition: .3s;
+}
+
+.benefit-plan a:hover {
+    background: #fff;
+    color: #080808;
+}
+
+.benefit-plan.featured {
+    border-color: #aaa;
+    background: #252525;
+}
+
+/* FINAL */
+
+.benefits-cta {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.benefits-cta h2 {
+    font-size: clamp(25px, 5vw, 42px);
+    margin: 18px 0;
+}
+
+.benefits-cta p {
+    color: #999;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+    .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .plans-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .benefits-banner {
+        min-height: 380px;
+        padding: 50px 7%;
+    }
+
+    .benefits-grid,
+    .plans-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .benefit-plan p {
+        min-height: auto;
+    }
+}

@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DAS CASINHA FC | Site Oficial</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js" defer></script>
+    <script src="js/header-conta.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                <img src="img/escudos/escudodascasinha.png" alt="Escudo Das Casinha FC">
+                <span>DAS CASINHA <strong>FC</strong></span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="nav-menu">
+                <a href="index.html" class="active">INÍCIO</a>
+                <a href="historia.html">O CLUBE</a>
+                <a href="elenco.html">ELENCO</a>
+                <a href="competicoes.html">COMPETIÇÕES</a>
+                <a href="patrocinadores.html">PATROCINADORES</a>
+                <a href="contato.html">CONTATO</a>
+                <a href="membros.html">VENHA SER MEMBRO</a>
+            </nav>
+
+            <!-- ACESSO À CONTA -->
+            <div class="header-account" id="header-account">
+
+                <a href="login.html" class="header-login" id="header-login">
+                    <span class="header-login-icon">♙</span>
+                    <span>ENTRAR</span>
+                </a>
+
+                <a href="minha-conta.html" class="header-profile" id="header-profile" hidden>
+                    <span class="header-avatar" id="header-avatar">U</span>
+
+                    <span class="header-profile-info">
+                        <small>MINHA CONTA</small>
+                        <strong id="header-user-name">USUÁRIO</strong>
+                    </span>
+
+                    <span class="header-profile-arrow">⌄</span>
+                </a>
+
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- DESTAQUE PRINCIPAL -->
+        <section class="hero">
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+                <span class="hero-tag">SITE OFICIAL</span>
+
+                <h1>MAIS QUE UM TIME.<br>
+                    <span>UMA FAMÍLIA.</span>
+                </h1>
+
+                <p>
+                    Tradição, união e paixão pelo futebol.
+                    Essa é a identidade do DAS CASINHA FC.
+                </p>
+
+                <a href="historia.html" class="btn">
+                    CONHEÇA NOSSA HISTÓRIA
+                </a>
+            </div>
+        </section>
+
+        <!-- SOBRE O CLUBE -->
+        <section class="section about">
+            <div class="container">
+                <div class="section-title">
+                    <span>QUEM SOMOS</span>
+                    <h2>NOSSA IDENTIDADE</h2>
+                </div>
+
+                <p class="about-text">
+                    O DAS CASINHA FC nasceu da união de pessoas
+                    que compartilham a mesma paixão: o futebol.
+
+                    Mais do que disputar campeonatos, buscamos
+                    construir uma história de amizade, dedicação
+                    e espírito de equipe.
+                </p>
+
+                <a href="historia.html" class="text-link">
+                    CONHEÇA O CLUBE →
+                </a>
+            </div>
+        </section>
+
+        <!-- JOGOS E RESULTADOS -->
+        <section class="section games">
+            <div class="container">
+
+                <div class="section-title">
+                    <span>ACOMPANHE O CLUBE</span>
+                    <h2>JOGOS E RESULTADOS</h2>
+                </div>
+
+                <div class="games-grid" id="games-container">
+
+                    <!-- PARTIDA 01 -->
+                    <article class="game-card">
+                        <span class="game-label">RESULTADO</span>
+
+                        <div class="teams">
+
+                            <div class="team">
+                                <img src="img/escudos/escudodascasinha.png"
+                                     alt="Escudo Das Casinha FC"
+                                     class="team-shield">
+                                <p>DAS CASINHA FC</p>
+                            </div>
+
+                            <span class="score">4 x 0</span>
+
+                            <div class="team">
+                                <img src="img/escudos/escudopsgimperial.jpeg"
+                                     alt="Escudo PSG Imperial"
+                                     class="team-shield">
+                                <p>PSG IMPERIAL</p>
+                            </div>
+
+                        </div>
+
+                        <p class="game-info">Campeonato Amador</p>
+
+                        <div class="game-details">
+                            <p>📅 20/12/2026</p>
+                            <p>🕒 15:00</p>
+                            <p>📍 Campo Municipal</p>
+                        </div>
+                    </article>
+
+                    <!-- PARTIDA 02 -->
+                    <article class="game-card">
+                        <span class="game-label">RESULTADO</span>
+
+                        <div class="teams">
+
+                            <div class="team">
+                                <img src="img/escudos/escudodascasinha.png"
+                                     alt="Escudo Das Casinha FC"
+                                     class="team-shield">
+                                <p>DAS CASINHA FC</p>
+                            </div>
+
+                            <span class="score">3 x 1</span>
+
+                            <div class="team">
+                                <img src="img/escudos/escudodomafuria.jpeg"
+                                     alt="Escudo Má Fúria"
+                                     class="team-shield">
+                                <p>MÁ FÚRIA</p>
+                            </div>
+
+                        </div>
+
+                        <p class="game-info">Campeonato Amador</p>
+
+                        <div class="game-details">
+                            <p>📅 27/12/2026</p>
+                            <p>🕒 16:00</p>
+                            <p>📍 Campo Municipal</p>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="center">
+                    <a href="competicoes.html" class="btn btn-outline">
+                        VER TODAS AS PARTIDAS
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- NOTÍCIAS -->
+        <section class="section news">
+            <div class="container">
+
+                <div class="section-title">
+                    <span>FIQUE POR DENTRO</span>
+                    <h2>NOTÍCIAS DO CLUBE</h2>
+                </div>
+
+                <div class="news-grid">
+
+                    <article class="news-card">
+                        <div class="news-image">
+                            <span>DAS CASINHA FC</span>
+                        </div>
+
+                        <div class="news-content">
+                            <span class="news-category">CLUBE</span>
+                            <h3>Uma história construída com união</h3>
+
+                            <p>
+                                Conheça a trajetória e os valores
+                                que fazem parte do Das Casinha.
+                            </p>
+
+                            <a href="historia.html">LER MAIS →</a>
+                        </div>
+                    </article>
+
+                    <article class="news-card">
+                        <div class="news-image second">
+                            <span>FUTEBOL</span>
+                        </div>
+
+                        <div class="news-content">
+                            <span class="news-category">COMPETIÇÕES</span>
+                            <h3>O clube segue em busca de novos desafios</h3>
+
+                            <p>
+                                Acompanhe a caminhada do time
+                                nas competições.
+                            </p>
+
+                            <a href="competicoes.html">LER MAIS →</a>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PATROCINADORES -->
+        <section class="section sponsors">
+            <div class="container">
+                <!-- Área reservada para os patrocinadores -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div>
+                <h2>DAS CASINHA FC</h2>
+                <p>Mais que um time. Uma família.</p>
+            </div>
+
+            <div class="footer-bottom">
+                © <span id="year"></span> DAS CASINHA FC.
+                Todos os direitos reservados.
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

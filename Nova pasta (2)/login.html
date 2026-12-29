@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080808">
+    <meta name="description" content="Entre na sua conta do Das Casinha FC.">
+
+    <title>Login | DAS CASINHA FC</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/auth.js" defer></script>
+</head>
+
+<body class="auth-page">
+
+    <main class="auth-container">
+
+
+        <section class="auth-card">
+
+            <div class="auth-brand">
+                <img src="img/escudos/escudodascasinha.png"
+                     alt="Escudo Das Casinha FC"
+                     onerror="this.style.display='none'">
+
+                <span>DAS CASINHA <strong>FC</strong></span>
+            </div>
+
+            <div class="auth-heading">
+                <span class="auth-overline">BEM-VINDO DE VOLTA</span>
+                <h1>FAZER LOGIN</h1>
+                <p>Acesse sua conta para continuar.</p>
+            </div>
+
+            <form id="login-form" class="auth-form">
+
+                <div class="auth-field">
+                    <label for="login-email">E-mail</label>
+                    <input type="email" id="login-email"
+                           placeholder="seuemail@email.com"
+                           autocomplete="email" required>
+                </div>
+
+                <div class="auth-field">
+                    <label for="login-password">Senha</label>
+                    <input type="password" id="login-password"
+                           placeholder="Digite sua senha"
+                           autocomplete="current-password" required>
+                </div>
+
+                <p id="login-message" class="auth-message" aria-live="polite"></p>
+
+                <button type="submit" class="auth-submit">
+                    ENTRAR NA MINHA CONTA
+                </button>
+
+            </form>
+
+            <div class="auth-footer">
+                Ainda não possui uma conta?
+                <a href="cadastro.html">Cadastre-se</a>
+            </div>
+
+        </section>
+
+        <p class="auth-copy">© <span id="auth-year"></span> DAS CASINHA FC</p>
+
+    </main>
+
+</body>
+</html>

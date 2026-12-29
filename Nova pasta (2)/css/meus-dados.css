@@ -1,0 +1,265 @@
+
+/* =====================================
+   DAS CASINHA FC | MEUS DADOS
+===================================== */
+
+.data-page {
+    min-height: 80vh;
+    background: #0b0b0b;
+    color: #fff;
+    padding-bottom: 70px;
+}
+
+.data-banner {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(135deg, #191919, #080808);
+    border-bottom: 1px solid #292929;
+}
+
+.data-banner > span,
+.data-subtitle {
+    color: #999;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.data-banner h1 {
+    font-size: clamp(35px, 6vw, 55px);
+    margin: 15px 0;
+    font-weight: 900;
+}
+
+.data-banner p {
+    color: #999;
+    line-height: 1.7;
+}
+
+.data-container {
+    width: min(1000px, 92%);
+    margin: 45px auto;
+}
+
+.data-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.data-top h2 {
+    font-size: 25px;
+    margin-top: 8px;
+}
+
+.back-button,
+.cancel-data-button {
+    padding: 12px 18px;
+    border: 1px solid #555;
+    color: #fff;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.back-button:hover,
+.cancel-data-button:hover {
+    background: #fff;
+    color: #080808;
+}
+
+.data-profile {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 25px;
+    margin-bottom: 30px;
+    background: #171717;
+    border: 1px solid #292929;
+    border-radius: 8px;
+}
+
+.data-avatar {
+    width: 65px;
+    height: 65px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #fff;
+    color: #080808;
+    font-size: 22px;
+    font-weight: 900;
+}
+
+.profile-status {
+    color: #aaa;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.data-profile h3 {
+    margin: 7px 0;
+    font-size: 19px;
+}
+
+.data-profile p {
+    color: #999;
+    font-size: 13px;
+}
+
+#member-data-form {
+    padding: 30px;
+    background: #171717;
+    border: 1px solid #292929;
+    border-radius: 8px;
+}
+
+.data-section-heading {
+    margin-bottom: 25px;
+}
+
+.data-section-heading h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.data-section-heading p {
+    color: #999;
+    font-size: 13px;
+}
+
+.data-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.data-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.data-field label {
+    color: #aaa;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.data-field input {
+    width: 100%;
+    padding: 14px;
+    background: #101010;
+    border: 1px solid #383838;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 14px;
+    outline: none;
+}
+
+.data-field input:focus {
+    border-color: #aaa;
+}
+
+.data-field input[readonly] {
+    color: #999;
+    background: #202020;
+    cursor: not-allowed;
+}
+
+.account-info-heading {
+    margin-top: 40px;
+}
+
+.data-actions {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.save-data-button {
+    padding: 14px 22px;
+    background: #fff;
+    color: #080808;
+    border: none;
+    font-size: 11px;
+    font-weight: 900;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.save-data-button:hover {
+    background: #bbb;
+}
+
+.data-message {
+    display: none;
+    padding: 13px;
+    margin-top: 20px;
+    background: #242424;
+    border: 1px solid #555;
+    color: #fff;
+    font-size: 13px;
+}
+
+.data-message.show {
+    display: block;
+}
+
+.data-security {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+    padding: 22px;
+    margin-top: 25px;
+    background: #171717;
+    border-left: 3px solid #888;
+}
+
+.data-security > span {
+    font-size: 22px;
+}
+
+.data-security h3 {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.data-security p {
+    color: #999;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+
+    .data-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #member-data-form {
+        padding: 20px;
+    }
+
+    .data-profile {
+        align-items: flex-start;
+    }
+
+    .data-actions {
+        flex-direction: column;
+    }
+
+    .save-data-button,
+    .cancel-data-button {
+        text-align: center;
+        width: 100%;
+    }
+}

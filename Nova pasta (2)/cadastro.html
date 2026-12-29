@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080808">
+    <meta name="description" content="Crie sua conta oficial no site do Das Casinha FC.">
+
+    <title>Cadastro | DAS CASINHA FC</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/auth.js" defer></script>
+</head>
+
+<body class="auth-page">
+
+    <main class="auth-container">
+
+        <a href="index.html" class="auth-back">← Voltar ao site</a>
+
+        <section class="auth-card">
+
+            <div class="auth-brand">
+                <img src="img/escudos/escudodascasinha.png"
+                     alt="Escudo Das Casinha FC"
+                     onerror="this.style.display='none'">
+
+                <span>DAS CASINHA <strong>FC</strong></span>
+            </div>
+
+            <div class="auth-heading">
+                <span class="auth-overline">FAÇA PARTE DO CLUBE</span>
+                <h1>CRIAR CONTA</h1>
+                <p>Cadastre-se para acompanhar o Das Casinha FC.</p>
+            </div>
+
+            <form id="register-form" class="auth-form">
+
+                <div class="auth-field">
+                    <label for="register-name">Nome completo</label>
+                    <input type="text" id="register-name"
+                           placeholder="Digite seu nome"
+                           autocomplete="name" required>
+                </div>
+
+                <div class="auth-field">
+                    <label for="register-email">E-mail</label>
+                    <input type="email" id="register-email"
+                           placeholder="seuemail@email.com"
+                           autocomplete="email" required>
+                </div>
+
+                <div class="auth-field">
+                    <label for="register-phone">Telefone</label>
+                    <input type="tel" id="register-phone"
+                           placeholder="(00) 00000-0000"
+                           autocomplete="tel" required>
+                </div>
+
+                <div class="auth-field">
+                    <label for="register-role">Tipo de conta</label>
+                    <select id="register-role" required>
+                        <option value="torcedor">Torcedor</option>
+                        <option value="jogador">Jogador</option>
+                    </select>
+                </div>
+
+                <div class="auth-field">
+                    <label for="register-password">Senha</label>
+
+                    <div class="password-wrapper">
+                        <input type="password" id="register-password"
+                               placeholder="Crie uma senha"
+                               minlength="8"
+                               autocomplete="new-password" required>
+
+                        <button type="button"
+                                class="toggle-password"
+                                data-target="register-password"
+                                aria-label="Mostrar senha"
+                                aria-pressed="false">
+                            <span class="eye-icon">◉</span>
+                        </button>
+                    </div>
+
+                    <small>Mínimo de 8 caracteres.</small>
+                </div>
+
+                <div class="auth-field">
+                    <label for="register-confirm">Confirmar senha</label>
+
+                    <div class="password-wrapper">
+                        <input type="password" id="register-confirm"
+                               placeholder="Digite a senha novamente"
+                               minlength="8"
+                               autocomplete="new-password" required>
+
+                        <button type="button"
+                                class="toggle-password"
+                                data-target="register-confirm"
+                                aria-label="Mostrar senha"
+                                aria-pressed="false">
+                            <span class="eye-icon">◉</span>
+                        </button>
+                    </div>
+                </div>
+
+                <label class="auth-terms">
+                    <input type="checkbox" id="register-terms" required>
+                    <span>Concordo com os termos de utilização do site.</span>
+                </label>
+
+                <p id="register-message" class="auth-message" aria-live="polite"></p>
+
+                <button type="submit" class="auth-submit">
+                    CRIAR MINHA CONTA
+                </button>
+
+            </form>
+
+            <div class="auth-footer">
+                Já possui uma conta?
+                <a href="login.html">Fazer login</a>
+            </div>
+
+        </section>
+
+        <p class="auth-copy">© <span id="auth-year"></span> DAS CASINHA FC</p>
+
+    </main>
+
+</body>
+</html>

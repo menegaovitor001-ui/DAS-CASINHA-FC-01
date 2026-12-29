@@ -1,0 +1,257 @@
+
+/* =====================================
+   DAS CASINHA FC | LOJA OFICIAL
+===================================== */
+
+.store-banner {
+    min-height: 440px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background:
+        linear-gradient(90deg, #080808 15%, rgba(8,8,8,.75) 60%, rgba(8,8,8,.3)),
+        url("../img/produtos/logo.jpeg") center/cover no-repeat,
+        #151515;
+    border-bottom: 1px solid #292929;
+}
+
+.store-banner-content {
+    max-width: 650px;
+}
+
+.store-banner-content > span,
+.store-intro > span,
+.store-section-title span,
+.store-cta > span {
+    color: #aaa;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.store-banner h1 {
+    font-size: clamp(48px, 8vw, 85px);
+    line-height: .95;
+    margin: 20px 0;
+    font-weight: 900;
+}
+
+.store-banner p {
+    color: #bbb;
+    max-width: 440px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.store-button {
+    display: inline-block;
+    background: #fff;
+    color: #080808;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-weight: 900;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.store-button:hover {
+    background: #bdbdbd;
+    transform: translateY(-3px);
+}
+
+.store-intro {
+    text-align: center;
+    padding-top: 75px;
+    padding-bottom: 35px;
+}
+
+.store-intro h2 {
+    font-size: clamp(27px, 4vw, 40px);
+    margin: 15px 0;
+}
+
+.store-intro p {
+    max-width: 600px;
+    margin: auto;
+    color: #999;
+    line-height: 1.7;
+}
+
+.store-categories {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding-top: 25px;
+    padding-bottom: 60px;
+}
+
+.category-item {
+    padding: 28px;
+    text-decoration: none;
+    color: #fff;
+    background: #181818;
+    border: 1px solid #292929;
+    transition: .3s;
+}
+
+.category-item:hover {
+    background: #252525;
+    border-color: #777;
+}
+
+.category-item span {
+    color: #888;
+    font-size: 12px;
+}
+
+.category-item h3 {
+    margin-top: 18px;
+    font-size: 18px;
+}
+
+.store-products {
+    padding-bottom: 65px;
+}
+
+.store-section-title {
+    margin: 40px 0 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #333;
+}
+
+.store-section-title h2 {
+    font-size: 30px;
+    margin-top: 8px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.product-card {
+    overflow: hidden;
+    background: #171717;
+    border: 1px solid #292929;
+    transition: .3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    border-color: #666;
+}
+
+.product-image {
+    height: 280px;
+    position: relative;
+    background: linear-gradient(135deg, #242424, #101010);
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #fff;
+    color: #080808;
+    padding: 7px 10px;
+    font-size: 10px;
+    font-weight: 900;
+}
+
+.product-info {
+    padding: 22px;
+}
+
+.product-info > span {
+    color: #888;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.product-info h3 {
+    margin: 10px 0;
+    font-size: 17px;
+}
+
+.product-info p {
+    color: #999;
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 42px;
+}
+
+.product-info strong {
+    display: block;
+    margin: 18px 0;
+    font-size: 13px;
+}
+
+.product-button {
+    width: 100%;
+    padding: 13px;
+    background: transparent;
+    border: 1px solid #777;
+    color: #fff;
+    cursor: pointer;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.product-button:hover {
+    background: #fff;
+    color: #080808;
+}
+
+.store-cta {
+    text-align: center;
+    padding: 75px 20px;
+    background: #171717;
+    border-top: 1px solid #333;
+}
+
+.store-cta h2 {
+    font-size: clamp(25px, 5vw, 42px);
+    margin: 18px 0;
+}
+
+.store-cta p {
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+@media (max-width: 800px) {
+    .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .store-banner {
+        min-height: 380px;
+        padding: 50px 7%;
+    }
+
+    .store-categories {
+        grid-template-columns: 1fr;
+    }
+
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 300px;
+    }
+}
